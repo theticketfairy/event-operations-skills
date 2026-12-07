@@ -1,12 +1,12 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "186567788b4881e5c37fadc69132756dd3c02bda",
+  "source_commit": "77daf078a59f5f24f417f5ec958f45504051da9c",
   "uncommitted_source": false,
   "skills": [
     {
       "name": "manage-orders-and-refunds",
       "source_path": "skills/manage-orders-and-refunds/SKILL.md",
-      "sha256": "8abfbaa4da6c53d50b187f8cb3342f1899478de2db5901831ab3ac901caa5066"
+      "sha256": "d0d2a10a9f96bd48141c309cbe1bee582d6b40de1e8386ca986342597e343b3d"
     },
     {
       "name": "manage-invitations-and-guest-lists",
