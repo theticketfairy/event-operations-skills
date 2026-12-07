@@ -1,72 +1,72 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "92b6ef1b5334b90280d2dfd24638451bddd9828b",
+  "source_commit": "a8b3a94f9d4ae5177928acbfd6c891ad9ea75b5e",
   "uncommitted_source": false,
   "skills": [
     {
       "name": "manage-orders-and-refunds",
       "source_path": "skills/manage-orders-and-refunds/SKILL.md",
-      "sha256": "d5fdb617f91c47d27dd9039ec14a2ca83a4569c0e308a76ca3b872d85c32acfd"
+      "sha256": "be4d701bb3fb739bd7f8caab7759694dc706b8b06cff4975fb3e40a25ec029e5"
     },
     {
       "name": "manage-invitations-and-guest-lists",
       "source_path": "skills/manage-invitations-and-guest-lists/SKILL.md",
-      "sha256": "9036b4c6f89abc89dd159f1d2374f4e9133a560c089781a7a6d98493c3baa39d"
+      "sha256": "bcc0b4edac479f0082f2f0b13d8bac06cac32fadc74294564997ae5c46b84a51"
     },
     {
       "name": "read-event-reports",
       "source_path": "skills/read-event-reports/SKILL.md",
-      "sha256": "dac90dad686bf8d1c7c2b7f3f5ca90f653a1df743c952f6844c19f78de626de0"
+      "sha256": "0fe197f177034371458ba3c0d3893674cb4ea70706d828004bf3df2a99384383"
     },
     {
       "name": "run-door-check-in",
       "source_path": "skills/run-door-check-in/SKILL.md",
-      "sha256": "5da4c365b616289f5d38f18dd9a444ba524204dcba34b2d9ba0c23672db148a9"
+      "sha256": "f7baa8ab8861cc0463c62b6271a7e5052d5f131862e58b76093676e3372686aa"
     },
     {
       "name": "get-paid-for-ticket-sales",
       "source_path": "skills/get-paid-for-ticket-sales/SKILL.md",
-      "sha256": "dec299f3cd864a657e4459878ab6f6cbc6da07ada906ea9e6bbf438dd5b65dad"
+      "sha256": "fea5a12a40fd1a311c2a365da86d2aa68dd3e9e2b24204e2d2a0d8aab11551f7"
     },
     {
       "name": "use-vault-and-capital",
       "source_path": "skills/use-vault-and-capital/SKILL.md",
-      "sha256": "0308efd5e9a3dec3f54e6093c4a4a1dd6332f5a54f00747762599eef4288a938"
+      "sha256": "58180705d6bfff5432f4e9627db8f831fefd7d38155a7c5a83faba60340b0e85"
     },
     {
       "name": "run-event-production",
       "source_path": "skills/run-event-production/SKILL.md",
-      "sha256": "6e7fd24b02fa6dc589084c2ea2600f075ef7af712323ccac245725f31ed1efc1"
+      "sha256": "e1511d333b4882450882f438de49cfbbded389a863c3a38040cfef87e992c87f"
     },
     {
       "name": "run-crew-and-volunteers",
       "source_path": "skills/run-crew-and-volunteers/SKILL.md",
-      "sha256": "4812378412f3ac2cc2841a1955ff36b4554a6c5dd6a81de524f8f40d5e7cf534"
+      "sha256": "535ee5e6b7cd08d625b230410fe92750c0f0ed9f637f9d784add575e8b9a557e"
     },
     {
       "name": "run-event-accreditation",
       "source_path": "skills/run-event-accreditation/SKILL.md",
-      "sha256": "83c43de35ce4911945bf9e59dbaf3dad05fc2147dafa94497db4563bf3a3d77f"
+      "sha256": "e651daeb304dd8dab35bf191ab49c18bdfb4a4b8ad1f209b79af3993840e9000"
     },
     {
       "name": "manage-traders-and-exhibitors",
       "source_path": "skills/manage-traders-and-exhibitors/SKILL.md",
-      "sha256": "efa8137aff32c3ff289e0cc0941c82f8eeb18b4c6c74a524a1b379075b4a26f9"
+      "sha256": "21c2d86c238c72086427f099852b5247ccdeb94cd3e2874393a30e58a41b0cfb"
     },
     {
       "name": "run-the-site-and-safety",
       "source_path": "skills/run-the-site-and-safety/SKILL.md",
-      "sha256": "16c1ca69e9f73054f0c354618bba8c5a5ddffeda57b885fdee5e6056504c7e77"
+      "sha256": "ff7b13ad40d591ee37843a1f4cccda281aa6e47abc11045f6dd1ed02c0872882"
     },
     {
       "name": "solve-ticketing-problems",
       "source_path": "skills/solve-ticketing-problems/SKILL.md",
-      "sha256": "3e25451bfa5a949413f1345f32c3fe8b39d6389b38add15995055aa71407c308"
+      "sha256": "9a70923daa82632df1b3495325d850e035b264c461b6ec793ff086b99210d3c3"
     },
     {
       "name": "work-with-fai",
       "source_path": "skills/work-with-fai/SKILL.md",
-      "sha256": "e6ecbb375d263e21c070e5f82057179cb305172e3318f2791435deb4f392e60c"
+      "sha256": "f3aaf6bec01a652b1ca2e7b2650daad9bdf1c7a69051fe00ac41d3544431d256"
     }
   ]
 }
